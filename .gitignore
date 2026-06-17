@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# APK/IPA files are too large for Git
+# Upload them directly to Netlify or use Netlify Large Media
+public/downloads/*.apk
+public/downloads/*.ipa
